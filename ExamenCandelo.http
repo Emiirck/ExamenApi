@@ -1,0 +1,6 @@
+@ExamenCandelo_HostAddress = http://localhost:5150
+
+GET {{ExamenCandelo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
